@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "games": {
     "fab": {
-      "version": "7.3.23",
-      "source": "@flesh-and-blood/cards@7.3.23",
-      "publishedAt": "2026-11-23T15:41:42.751Z",
+      "version": "7.3.26",
+      "source": "@flesh-and-blood/cards@7.3.26",
+      "publishedAt": "2026-11-30T16:35:08.492Z",
       "cardCount": 5371,
-      "printingCount": 17838,
-      "imageCount": 12437,
+      "printingCount": 17840,
+      "imageCount": 12439,
       "missingImageCount": 11,
       "catalog": "catalog/fab/index.json",
       "aliases": "catalog/fab/image-aliases.json",
@@ -15,10 +15,8 @@
       "imageUrl": "https://squarciateam.github.io/squarcia-assets/images/fab/{key}.webp",
       "thumbUrl": "https://squarciateam.github.io/squarcia-assets/images/fab/thumbs/{key}.webp",
       "changelog": {
-        "addedCardCount": 1,
-        "addedCards": [
-          "Fury"
-        ]
+        "addedCardCount": 0,
+        "addedCards": []
       }
     },
     "pokemon": {
