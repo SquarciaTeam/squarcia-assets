@@ -64,9 +64,9 @@
       }
     },
     "cyberpunk": {
-      "version": "2026-11-30",
+      "version": "2026-12-07",
       "source": "NetDeck (galleria ufficiale Cyberpunk TCG)",
-      "publishedAt": "2026-11-30T16:36:12.156Z",
+      "publishedAt": "2026-12-07T16:41:39.232Z",
       "cardCount": 154,
       "printingCount": 867,
       "imageCount": 867,
@@ -77,11 +77,8 @@
       "imageUrl": "https://squarciateam.github.io/squarcia-assets/images/cyberpunk/{key}.webp",
       "thumbUrl": "https://squarciateam.github.io/squarcia-assets/images/cyberpunk/thumbs/{key}.webp",
       "changelog": {
-        "addedCardCount": 2,
-        "addedCards": [
-          "Guts — Rebecca's Carnage",
-          "David Martinez — Built Different"
-        ]
+        "addedCardCount": 0,
+        "addedCards": []
       }
     }
   }
