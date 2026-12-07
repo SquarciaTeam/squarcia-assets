@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "games": {
     "fab": {
-      "version": "7.3.26",
-      "source": "@flesh-and-blood/cards@7.3.26",
-      "publishedAt": "2026-11-30T16:35:08.492Z",
-      "cardCount": 5371,
-      "printingCount": 17840,
-      "imageCount": 12439,
+      "version": "7.3.28",
+      "source": "@flesh-and-blood/cards@7.3.28",
+      "publishedAt": "2026-12-07T16:40:01.706Z",
+      "cardCount": 5387,
+      "printingCount": 17872,
+      "imageCount": 12455,
       "missingImageCount": 11,
       "catalog": "catalog/fab/index.json",
       "aliases": "catalog/fab/image-aliases.json",
@@ -15,8 +15,25 @@
       "imageUrl": "https://squarciateam.github.io/squarcia-assets/images/fab/{key}.webp",
       "thumbUrl": "https://squarciateam.github.io/squarcia-assets/images/fab/thumbs/{key}.webp",
       "changelog": {
-        "addedCardCount": 0,
-        "addedCards": []
+        "addedCardCount": 16,
+        "addedCards": [
+          "Bluster Thrusters",
+          "Exchange Pleasantries",
+          "Feverpitch Boots",
+          "Feverpitch Carapace",
+          "Feverpitch Eye",
+          "Grease Knockers",
+          "Ill Intent Illuminators",
+          "Ill Intent Steps",
+          "Ill Intent Transfuser",
+          "Plaguespreader Boots",
+          "Plaguespreader Carapace",
+          "Plaguespreader Hood",
+          "Point Drawers",
+          "Prescription Pacers",
+          "Prescription Perceptors",
+          "Prescription Pulmonic"
+        ]
       }
     },
     "pokemon": {
