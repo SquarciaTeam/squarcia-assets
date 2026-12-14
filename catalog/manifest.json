@@ -38,12 +38,12 @@
       }
     },
     "cyberpunk": {
-      "version": "2026-12-07",
+      "version": "2026-12-14",
       "source": "NetDeck (galleria ufficiale Cyberpunk TCG)",
-      "publishedAt": "2026-12-07T16:41:39.232Z",
-      "cardCount": 154,
-      "printingCount": 867,
-      "imageCount": 867,
+      "publishedAt": "2026-12-14T21:59:52.347Z",
+      "cardCount": 160,
+      "printingCount": 873,
+      "imageCount": 873,
       "missingImageCount": 0,
       "catalog": "catalog/cyberpunk/index.json",
       "aliases": "catalog/cyberpunk/image-aliases.json",
@@ -51,8 +51,15 @@
       "imageUrl": "https://squarciateam.github.io/squarcia-assets/images/cyberpunk/{key}.webp",
       "thumbUrl": "https://squarciateam.github.io/squarcia-assets/images/cyberpunk/thumbs/{key}.webp",
       "changelog": {
-        "addedCardCount": 0,
-        "addedCards": []
+        "addedCardCount": 6,
+        "addedCards": [
+          "Rebecca — Guns and Giggles",
+          "Zhuo — Maine's Answer",
+          "Gloria Martinez — On the Clock",
+          "Wired Reaver",
+          "Dorio Gunnarsdóttir — Cold Steel",
+          "Lucyna Kushinada — Arasaka Prodigy"
+        ]
       }
     }
   }
