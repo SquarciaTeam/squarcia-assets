@@ -20,9 +20,9 @@
       }
     },
     "pokemon": {
-      "version": "2026-12-07",
+      "version": "2026-12-14",
       "source": "TCGdex (api.tcgdex.net)",
-      "publishedAt": "2026-12-07T16:41:00.447Z",
+      "publishedAt": "2026-12-14T21:59:21.112Z",
       "cardCount": 21439,
       "printingCount": 30969,
       "imageCount": 19669,
@@ -33,17 +33,8 @@
       "imageUrl": "https://assets.tcgdex.net/{key}/high.webp",
       "thumbUrl": "https://assets.tcgdex.net/{key}/low.webp",
       "changelog": {
-        "addedCardCount": 8,
-        "addedCards": [
-          "Masquerain",
-          "Magmortar",
-          "Enamorus",
-          "Kommo-o",
-          "Spritzee",
-          "Seel",
-          "Kyogre",
-          "Dedenne GX"
-        ]
+        "addedCardCount": 0,
+        "addedCards": []
       }
     },
     "cyberpunk": {
