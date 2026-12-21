@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "games": {
     "fab": {
-      "version": "7.3.28",
-      "source": "@flesh-and-blood/cards@7.3.28",
-      "publishedAt": "2026-12-14T21:58:42.247Z",
-      "cardCount": 5387,
-      "printingCount": 17872,
-      "imageCount": 12455,
+      "version": "7.3.30",
+      "source": "@flesh-and-blood/cards@7.3.30",
+      "publishedAt": "2026-12-21T12:36:09.824Z",
+      "cardCount": 5389,
+      "printingCount": 17879,
+      "imageCount": 12461,
       "missingImageCount": 11,
       "catalog": "catalog/fab/index.json",
       "aliases": "catalog/fab/image-aliases.json",
@@ -15,8 +15,11 @@
       "imageUrl": "https://squarciateam.github.io/squarcia-assets/images/fab/{key}.webp",
       "thumbUrl": "https://squarciateam.github.io/squarcia-assets/images/fab/thumbs/{key}.webp",
       "changelog": {
-        "addedCardCount": 0,
-        "addedCards": []
+        "addedCardCount": 2,
+        "addedCards": [
+          "Investments of Providence",
+          "One-Track Mind"
+        ]
       }
     },
     "pokemon": {
