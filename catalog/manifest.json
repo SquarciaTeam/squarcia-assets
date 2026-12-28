@@ -20,9 +20,9 @@
       }
     },
     "pokemon": {
-      "version": "2026-12-21",
+      "version": "2026-12-28",
       "source": "TCGdex (api.tcgdex.net)",
-      "publishedAt": "2026-12-21T12:36:56.577Z",
+      "publishedAt": "2026-12-28T13:56:16.670Z",
       "cardCount": 21439,
       "printingCount": 30969,
       "imageCount": 19669,
