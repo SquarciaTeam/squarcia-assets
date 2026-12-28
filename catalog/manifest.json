@@ -38,12 +38,12 @@
       }
     },
     "cyberpunk": {
-      "version": "2026-12-21",
+      "version": "2026-12-28",
       "source": "NetDeck (galleria ufficiale Cyberpunk TCG)",
-      "publishedAt": "2026-12-21T12:37:32.783Z",
-      "cardCount": 160,
-      "printingCount": 873,
-      "imageCount": 873,
+      "publishedAt": "2026-12-28T13:57:17.588Z",
+      "cardCount": 163,
+      "printingCount": 877,
+      "imageCount": 877,
       "missingImageCount": 0,
       "catalog": "catalog/cyberpunk/index.json",
       "aliases": "catalog/cyberpunk/image-aliases.json",
@@ -51,8 +51,12 @@
       "imageUrl": "https://squarciateam.github.io/squarcia-assets/images/cyberpunk/{key}.webp",
       "thumbUrl": "https://squarciateam.github.io/squarcia-assets/images/cyberpunk/thumbs/{key}.webp",
       "changelog": {
-        "addedCardCount": 0,
-        "addedCards": []
+        "addedCardCount": 3,
+        "addedCards": [
+          "Monowire — Lucy's Reach",
+          "Found Family",
+          "See What I See"
+        ]
       }
     }
   }
